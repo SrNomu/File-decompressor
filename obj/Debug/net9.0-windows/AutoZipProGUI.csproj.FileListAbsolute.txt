@@ -1,0 +1,14 @@
+C:\Users\pedro\Documents\VSCode\AutoZip\AutoZipProGUI\bin\Debug\net9.0-windows\AutoZipProGUI.exe
+C:\Users\pedro\Documents\VSCode\AutoZip\AutoZipProGUI\bin\Debug\net9.0-windows\AutoZipProGUI.deps.json
+C:\Users\pedro\Documents\VSCode\AutoZip\AutoZipProGUI\bin\Debug\net9.0-windows\AutoZipProGUI.runtimeconfig.json
+C:\Users\pedro\Documents\VSCode\AutoZip\AutoZipProGUI\bin\Debug\net9.0-windows\AutoZipProGUI.dll
+C:\Users\pedro\Documents\VSCode\AutoZip\AutoZipProGUI\bin\Debug\net9.0-windows\AutoZipProGUI.pdb
+C:\Users\pedro\Documents\VSCode\AutoZip\AutoZipProGUI\obj\Debug\net9.0-windows\AutoZipProGUI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pedro\Documents\VSCode\AutoZip\AutoZipProGUI\obj\Debug\net9.0-windows\AutoZipProGUI.AssemblyInfoInputs.cache
+C:\Users\pedro\Documents\VSCode\AutoZip\AutoZipProGUI\obj\Debug\net9.0-windows\AutoZipProGUI.AssemblyInfo.cs
+C:\Users\pedro\Documents\VSCode\AutoZip\AutoZipProGUI\obj\Debug\net9.0-windows\AutoZipProGUI.csproj.CoreCompileInputs.cache
+C:\Users\pedro\Documents\VSCode\AutoZip\AutoZipProGUI\obj\Debug\net9.0-windows\AutoZipProGUI.dll
+C:\Users\pedro\Documents\VSCode\AutoZip\AutoZipProGUI\obj\Debug\net9.0-windows\refint\AutoZipProGUI.dll
+C:\Users\pedro\Documents\VSCode\AutoZip\AutoZipProGUI\obj\Debug\net9.0-windows\AutoZipProGUI.pdb
+C:\Users\pedro\Documents\VSCode\AutoZip\AutoZipProGUI\obj\Debug\net9.0-windows\AutoZipProGUI.genruntimeconfig.cache
+C:\Users\pedro\Documents\VSCode\AutoZip\AutoZipProGUI\obj\Debug\net9.0-windows\ref\AutoZipProGUI.dll
