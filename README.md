@@ -12,6 +12,8 @@
 
 AutoZip Pro is a desktop application designed to simplify the extraction of compressed files.
 
+This project is still under development and was built with the support of AI tools such as ChatGPT and Tabnine, helping to speed up development and improve implementation.
+
 It allows users to:
 - Extract multiple files at once  
 - Work with `.zip`, `.rar`, and `.7z` formats  
@@ -52,3 +54,39 @@ Make sure it's added to PATH or installed in the default directory.
 ```bash
 git clone https://github.com/SrNomu/AutoZipPro.git
 cd AutoZipPro
+```
+
+### ▶️ Running the App
+
+Open the project in Visual Studio and run it:
+
+```bash
+
+F5
+
+```
+Or build the executable and run manually.
+
+### 🔐 Features
+
+- Multi-file extraction
+- Password support
+- Pause and resume extraction
+- Cancel process anytime
+- Progress bar with time estimation
+- Simple and clean dark interface
+
+###⚠️ Important
+
+- Requires 7-Zip installed
+- Do NOT delete or move 7z.exe during execution
+- Some archives may require correct password
+
+### 🚧 Status
+
+In development 🚧
+
+### 👨‍💻 Author
+
+Pedro Penrique
+GitHub: https://github.com/SrNomu
