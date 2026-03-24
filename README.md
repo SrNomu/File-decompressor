@@ -25,7 +25,8 @@ It allows users to:
 
 ## 🖼️ Preview
 
-> Add a screenshot or GIF here
+<img width="393" height="430" alt="image" src="https://github.com/user-attachments/assets/59e10f31-2314-4c1b-8f28-85e2bd7be8d3" />
+
 
 ---
 
