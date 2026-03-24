@@ -56,16 +56,19 @@ git clone https://github.com/SrNomu/AutoZipPro.git
 cd AutoZipPro
 ```
 
+---
+
 ### ▶️ Running the App
 
 Open the project in Visual Studio and run it:
 
 ```bash
-
 F5
-
 ```
+
 Or build the executable and run manually.
+
+---
 
 ### 🔐 Features
 
@@ -76,17 +79,25 @@ Or build the executable and run manually.
 - Progress bar with time estimation
 - Simple and clean dark interface
 
+---
+
 ###⚠️ Important
 
 - Requires 7-Zip installed
 - Do NOT delete or move 7z.exe during execution
 - Some archives may require correct password
 
+---
+
 ### 🚧 Status
 
 In development 🚧
+
+---
 
 ### 👨‍💻 Author
 
 Pedro Penrique
 GitHub: https://github.com/SrNomu
+
+---
